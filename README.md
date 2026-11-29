@@ -1,1 +1,1 @@
-tripsyn
+tripsync
